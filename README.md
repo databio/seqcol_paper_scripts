@@ -4,7 +4,10 @@
 This repository contains scripts, metadata and archived results for the paper "Taming the reference genome jungle: the refget sequence collection standard"
 
 
-A preprint of the paper can be found here:
+The paper is published in *Bioinformatics*:
+https://doi.org/10.1093/bioinformatics/btag554
+
+The preprint can be found here:
 https://www.biorxiv.org/content/10.1101/2025.10.06.680641v1.full.pdf
 
 
